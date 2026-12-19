@@ -46,7 +46,11 @@ A sponsor may propose commercial-use arrangements, institutional access, licensi
 
 ### Research and evaluation
 
-The announced research portfolio includes distinct research lines. A sponsor may select the line it wishes to support; the USD 40,000 proposal is not automatically earmarked for the Human-AI-Authorization-Evaluation project described below. The selected project's scope, deliverables, schedule, and budget allocation will be agreed in writing.\n\n**Human-AI-Authorization-Evaluation**\n\nThis separate project examines human intent, authorization boundaries, delegated AI actions, and the reconstruction of engineering decisions from evidence. Its current public proposal distinguishes two phases:
+The announced research portfolio includes distinct research lines. A sponsor may select the line it wishes to support; the USD 40,000 proposal is not automatically earmarked for the Human-AI-Authorization-Evaluation project described below. The selected project's scope, deliverables, schedule, and budget allocation will be agreed in writing.
+
+**Human-AI-Authorization-Evaluation**
+
+This separate project examines human intent, authorization boundaries, delegated AI actions, and the reconstruction of engineering decisions from evidence. Its current public proposal distinguishes two phases:
 
 **Phase 1 — Evidence-Packet Construction and Investigator-Side Assessment**
 
@@ -72,7 +76,13 @@ A future human-participant study may be considered after the evidence materials,
 
 No human reviewers have been recruited or assessed, and no human-review data have been collected. Phase 2 is not an unconditional commitment.
 
-**BAES-CRCA-001 — Causal Reasoning and Counterfactual Accountability in AI Engineering**\n\nA separate research track within the [BAES-Research-Program](https://github.com/babak-rasti-meymandi/BAES-Research-Program) examines causal reasoning, counterfactual assessment, and accountability in AI engineering. Its exploratory and preliminary work is distinct from the Human-AI-Authorization-Evaluation project and must not be represented as an authorized formal pilot, completed validation, or established empirical result unless the relevant research records explicitly support that status.\n\nThe research lines share a broader BAES context but retain separate research questions, methods, evidence, findings, and maturity boundaries.\n\n### Research resources
+**BAES-CRCA-001 — Causal Reasoning and Counterfactual Accountability in AI Engineering**
+
+A separate research track within the [BAES-Research-Program](https://github.com/babak-rasti-meymandi/BAES-Research-Program) examines causal reasoning, counterfactual assessment, and accountability in AI engineering. Its exploratory and preliminary work is distinct from the Human-AI-Authorization-Evaluation project and must not be represented as an authorized formal pilot, completed validation, or established empirical result unless the relevant research records explicitly support that status.
+
+The research lines share a broader BAES context but retain separate research questions, methods, evidence, findings, and maturity boundaries.
+
+### Research resources
 
 - [Current Sponsorship and Collaboration Opportunities](current-opportunities.md)
 - [Independent Evaluation Brief](evaluation-brief.md)
