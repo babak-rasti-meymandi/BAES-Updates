@@ -48,6 +48,24 @@ BAES-Updates does not replace BAES-Public. Changes to the standard itself belong
 
 *Conceptual overview of the BAES layers. This diagram is explanatory and is not evidence of independent validation.*
 
+## Research activity
+
+The public research portfolio includes distinct lines of work. They address related governance questions but have separate research questions, methods, evidence, and status boundaries.
+
+### Human-AI Authorization Evaluation
+
+The [Human-AI-Authorization-Evaluation project](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation) examines how human intent, authorization boundaries, delegated AI actions, and engineering evidence can be reconstructed in AI-assisted engineering.
+
+Its current public scope distinguishes investigator-side evidence-packet assessment from a possible later human-review phase. Human-review activity remains deferred and conditional; no human-review results or independent validation should be inferred.
+
+### BAES-CRCA-001 — Causal Reasoning and Counterfactual Accountability in AI Engineering
+
+A separate research track within [BAES-Research-Program](https://github.com/babak-rasti-meymandi/BAES-Research-Program) examines causal reasoning, counterfactual assessment, and accountability in AI engineering.
+
+This track is distinct from the Human-AI-Authorization-Evaluation project. Exploratory work, preliminary evaluation materials, and proposed pilot criteria must not be represented as an authorized formal pilot, completed validation, or established empirical result unless the relevant research records explicitly support that status.
+
+The two tracks may inform broader BAES research, but their datasets, evaluation criteria, methods, findings, and maturity claims must not be merged by implication.
+
 ## Repository structure
 
 - **[collaboration/](collaboration/README.md)** — commercial consulting, founding sponsorship, and research collaboration.
