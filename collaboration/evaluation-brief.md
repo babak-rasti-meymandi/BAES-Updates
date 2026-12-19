@@ -6,7 +6,7 @@
 **Research Area:** Human Authority and Authorized Action in AI-Assisted Engineering  
 **Research Lead:** Babak Rasti M.  
 **Status:** Phase 1 active; Phase 2 deferred and conditional  
-**Proposal Type:** Independent research proposal
+**Proposal Type:** Independent research proposal\n\n**Sponsorship note:** This brief describes only the Human-AI-Authorization-Evaluation research line. The separate USD 40,000 founding sponsorship proposal applies to the announced BAES research portfolio; it is not automatically allocated in full or in part to this project. A sponsor may select this or another announced research line, with project-specific funding and deliverables agreed separately in writing.
 
 ---
 
