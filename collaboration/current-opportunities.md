@@ -12,7 +12,18 @@ Each opportunity is subject to a clearly defined scope, agreed deliverables, and
 
 The current name of BAES is not necessarily its final or unchangeable name. A sponsor formally designated as a Founding Sponsor or Principal Institutional Partner may submit a formal proposal for future naming; that proposal will receive substantial weight and priority in the review and decision-making process. This is a proposal right, not unilateral naming authority, and does not transfer ownership or control of BAES. Any such recognition and the final approval process must be documented separately.
 
-## Research portfolio and sponsor selection\n\nThe USD 40,000 founding sponsorship is intended to support the announced BAES research portfolio. It is **not automatically assigned to the Human-AI-Authorization-Evaluation project alone**, nor does the public listing of a research line mean that it has already received funding. A sponsor may indicate which announced research line is of greatest interest. The parties will then agree the selected research scope, deliverables, resources, schedule, and budget allocation before any work begins. BAES development and the founder's Research and Engineering Leadership may form part of the agreed programme.\n\nThe currently announced research lines include:\n\n- **Human-AI-Authorization-Evaluation** — an evidence-based examination of human intent, authorization, delegated AI action, and reconstruction from engineering evidence. Its public project proposal and phase boundaries are described below and in the [Evaluation Brief](evaluation-brief.md).\n- **BAES-CRCA-001 — Causal Reasoning and Counterfactual Accountability in AI Engineering** — a separate research track examining causal reasoning, counterfactual assessment, and accountability in AI engineering. Its exploratory and preliminary work must not be presented as an authorized formal pilot or completed validation unless the governing research records explicitly establish that status.\n\nThese are distinct research lines. A sponsor's interest in one does not imply support for the other, and their methods, evidence, findings, and maturity claims will remain separate.\n\n## Opportunity 01 — Independent Evaluation of Human Authorization in AI-Assisted Engineering
+## Research portfolio and sponsor selection
+
+The USD 40,000 founding sponsorship is intended to support the announced BAES research portfolio. It is **not automatically assigned to the Human-AI-Authorization-Evaluation project alone**, nor does the public listing of a research line mean that it has already received funding. A sponsor may indicate which announced research line is of greatest interest. The parties will then agree the selected research scope, deliverables, resources, schedule, and budget allocation before any work begins. BAES development and the founder's Research and Engineering Leadership may form part of the agreed programme.
+
+The currently announced research lines include:
+
+- **Human-AI-Authorization-Evaluation** — an evidence-based examination of human intent, authorization, delegated AI action, and reconstruction from engineering evidence. Its public project proposal and phase boundaries are described below and in the [Evaluation Brief](evaluation-brief.md).
+- **BAES-CRCA-001 — Causal Reasoning and Counterfactual Accountability in AI Engineering** — a separate research track examining causal reasoning, counterfactual assessment, and accountability in AI engineering. Its exploratory and preliminary work must not be presented as an authorized formal pilot or completed validation unless the governing research records explicitly establish that status.
+
+These are distinct research lines. A sponsor's interest in one does not imply support for the other, and their methods, evidence, findings, and maturity claims will remain separate.
+
+## Opportunity 01 — Independent Evaluation of Human Authorization in AI-Assisted Engineering
 
 **Status:** Open for Discussion  
 **Current research phase:** Phase 1 — Active  
@@ -152,7 +163,7 @@ The precise deliverables and acceptance criteria will be agreed in advance.
 
 The portfolio-level founding sponsorship proposal is **USD 40,000**, with an approximate six-month initial planning envelope. If this research line is selected by the sponsor, an agreed portion of the sponsorship may support its defined activities alongside BAES development and the founder's Research and Engineering Leadership. The amount allocated to this project is not fixed in advance and must be agreed in the project-specific scope. The planning period and work sequence may be adjusted by mutual written agreement; the amount is not a consulting fee, equity investment, or purchase price for BAES.
 
-The proposed payment schedule is:
+If this Human-AI-Authorization-Evaluation research line is selected and the parties agree to allocate the full USD 40,000 sponsorship to its defined programme, the following indicative payment schedule may be used. It is not an automatic allocation or commitment for this project; a different selected research line may require a different milestone structure:
 
 | Payment stage | Amount | Proposed payment condition |
 |---|---:|---|
@@ -308,7 +319,8 @@ Relevant public resources:
 
 - [BAES-Public — Public standard and research foundation](https://github.com/babak-rasti-meymandi/BAES-Public)
 - [BAES Foundation Status & Maturity — Established Foundation and validation boundaries](https://github.com/babak-rasti-meymandi/BAES-Public/blob/main/06_BAES_Foundation_Status_and_Maturity.md)
-- [Human-AI-Authorization-Evaluation — Independent evaluation project](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation)\n- [BAES-Research-Program — Coordinated research programme and project registry](https://github.com/babak-rasti-meymandi/BAES-Research-Program)
+- [Human-AI-Authorization-Evaluation — Independent evaluation project](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation)
+- [BAES-Research-Program — Coordinated research programme and project registry](https://github.com/babak-rasti-meymandi/BAES-Research-Program)
 - [Evaluation Brief — Research design and proposed budget](evaluation-brief.md)
 - [Research Phases and Current Scope](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation/blob/main/15-Research-Phases-and-Current-Scope.md)
 
