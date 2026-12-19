@@ -164,7 +164,8 @@ Please do not include confidential information in a public message. Scope, deliv
 ### Related public resources
 
 - [BAES-Public — the public standard](https://github.com/babak-rasti-meymandi/BAES-Public)
-- [Human-AI-Authorization-Evaluation — the separate evaluation project](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation)\n- [BAES-Research-Program — coordinated research programme](https://github.com/babak-rasti-meymandi/BAES-Research-Program)
+- [Human-AI-Authorization-Evaluation — the separate evaluation project](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation)
+- [BAES-Research-Program — coordinated research programme](https://github.com/babak-rasti-meymandi/BAES-Research-Program)
 - [Research opportunity and funding proposal](current-opportunities.md)
 - [Research brief](evaluation-brief.md)
 - [BAES-Updates home](../README.md)
