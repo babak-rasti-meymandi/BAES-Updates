@@ -23,7 +23,7 @@ This page is designed for a quick first read. Start with the summary below; the 
 | **Pricing** | Quoted after the scope is defined |
 | **Status** | Proposed consulting offering; engagement terms must be agreed before work begins |
 
-**Looking for research funding instead?** Go to [Independent Evaluation of Human Authorization](current-opportunities.md). The research proposal and commercial consulting are separate paths.
+**Looking for research funding instead?** See [Founding Sponsorship and Current Opportunities](current-opportunities.md), which describes the announced research portfolio and allows a prospective sponsor to indicate the research line of interest. Sponsorship and commercial consulting are separate paths.
 
 ## Quick navigation
 
@@ -164,7 +164,7 @@ Please do not include confidential information in a public message. Scope, deliv
 ### Related public resources
 
 - [BAES-Public — the public standard](https://github.com/babak-rasti-meymandi/BAES-Public)
-- [Human-AI-Authorization-Evaluation — the separate evaluation project](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation)
+- [Human-AI-Authorization-Evaluation — the separate evaluation project](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation)\n- [BAES-Research-Program — coordinated research programme](https://github.com/babak-rasti-meymandi/BAES-Research-Program)
 - [Research opportunity and funding proposal](current-opportunities.md)
 - [Research brief](evaluation-brief.md)
 - [BAES-Updates home](../README.md)
