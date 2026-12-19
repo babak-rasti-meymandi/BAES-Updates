@@ -2,7 +2,7 @@
 
 This page describes the proposed founding sponsorship and related research collaboration opportunities for the Babak AI Engineering Standard (BAES).
 
-The initial request is **USD 40,000 in founding sponsorship** to support strategic collaboration, continued BAES development, and practical application of the standard. The proposed budget includes a defined allocation for the founder's **Research and Engineering Leadership**, alongside agreed research, engineering, and development activities.
+The initial request is **USD 40,000 in founding sponsorship** for the announced BAES research portfolio, continued BAES development, and practical application of the standard. This is a portfolio-level sponsorship proposal, not a fixed grant earmarked in advance for one particular research project. A prospective sponsor may identify the announced research line it wishes to support; the selected scope, deliverables, budget allocation, and any associated development activities will then be agreed in writing. The proposed budget includes a defined allocation for the founder's **Research and Engineering Leadership**.
 
 This is a sponsorship proposal, not an equity investment, purchase of BAES intellectual property, or payment for a consulting project. The initial planning period is approximately six months and is a negotiable planning horizon, not an inflexible completion deadline.
 
@@ -12,13 +12,13 @@ Each opportunity is subject to a clearly defined scope, agreed deliverables, and
 
 The current name of BAES is not necessarily its final or unchangeable name. A sponsor formally designated as a Founding Sponsor or Principal Institutional Partner may submit a formal proposal for future naming; that proposal will receive substantial weight and priority in the review and decision-making process. This is a proposal right, not unilateral naming authority, and does not transfer ownership or control of BAES. Any such recognition and the final approval process must be documented separately.
 
-## Opportunity 01 — Independent Evaluation of Human Authorization in AI-Assisted Engineering
+## Research portfolio and sponsor selection\n\nThe USD 40,000 founding sponsorship is intended to support the announced BAES research portfolio. It is **not automatically assigned to the Human-AI-Authorization-Evaluation project alone**, nor does the public listing of a research line mean that it has already received funding. A sponsor may indicate which announced research line is of greatest interest. The parties will then agree the selected research scope, deliverables, resources, schedule, and budget allocation before any work begins. BAES development and the founder's Research and Engineering Leadership may form part of the agreed programme.\n\nThe currently announced research lines include:\n\n- **Human-AI-Authorization-Evaluation** — an evidence-based examination of human intent, authorization, delegated AI action, and reconstruction from engineering evidence. Its public project proposal and phase boundaries are described below and in the [Evaluation Brief](evaluation-brief.md).\n- **BAES-CRCA-001 — Causal Reasoning and Counterfactual Accountability in AI Engineering** — a separate research track examining causal reasoning, counterfactual assessment, and accountability in AI engineering. Its exploratory and preliminary work must not be presented as an authorized formal pilot or completed validation unless the governing research records explicitly establish that status.\n\nThese are distinct research lines. A sponsor's interest in one does not imply support for the other, and their methods, evidence, findings, and maturity claims will remain separate.\n\n## Opportunity 01 — Independent Evaluation of Human Authorization in AI-Assisted Engineering
 
 **Status:** Open for Discussion  
 **Current research phase:** Phase 1 — Active  
 **Next research phase:** Phase 2 — Deferred and Conditional  
 **Proposed programme duration:** Approximately six months  
-**Proposed programme funding:** USD 40,000
+**Funding status:** Eligible for consideration under the portfolio-level USD 40,000 founding sponsorship; allocation depends on sponsor selection and a separate written scope.
 
 ### Objective
 
@@ -38,7 +38,7 @@ The project is organized into two distinct phases.
 
 **Status: Active**
 
-Phase 1 remains active, but substantial investigator-side work has already been recorded. The current funding opportunity is for completion, stabilization, source/criteria review, and appropriately bounded reporting—not for presenting completed investigator-side work as a future independent evaluation.
+Phase 1 remains active, but substantial investigator-side work has already been recorded. If this research line is selected by a sponsor, the agreed support may cover completion, stabilization, source/criteria review, and appropriately bounded reporting—not presenting completed investigator-side work as a future independent evaluation. The USD 40,000 portfolio-level proposal is not pre-allocated to this project.
 
 **Completed to date (investigator-side):**
 
@@ -108,7 +108,7 @@ The brief is a research proposal, not a frozen protocol, preregistered study, co
 
 ### Proposed Scope of Collaboration
 
-The immediate collaboration opportunity concerns completion and independent scrutiny of Phase 1. It may include:
+If this research line is selected for support, the project-specific collaboration may concern completion and independent scrutiny of Phase 1. It may include:
 
 1. Supporting final stabilization and version control of the S01 evidence packets and evidence index.
 2. Reviewing the recovered historical C1–C20 criteria and the separate Proposed v0.1 set without merging them.
@@ -150,7 +150,7 @@ The precise deliverables and acceptance criteria will be agreed in advance.
 
 ### Funding, Payment Structure, and Duration
 
-The proposed founding sponsorship is **USD 40,000**, with an approximate six-month initial planning envelope. It supports the agreed independent research and BAES development programme and includes a defined allocation for the founder's Research and Engineering Leadership. The planning period and work sequence may be adjusted by mutual written agreement; the amount is not a consulting fee, equity investment, or purchase price for BAES.
+The portfolio-level founding sponsorship proposal is **USD 40,000**, with an approximate six-month initial planning envelope. If this research line is selected by the sponsor, an agreed portion of the sponsorship may support its defined activities alongside BAES development and the founder's Research and Engineering Leadership. The amount allocated to this project is not fixed in advance and must be agreed in the project-specific scope. The planning period and work sequence may be adjusted by mutual written agreement; the amount is not a consulting fee, equity investment, or purchase price for BAES.
 
 The proposed payment schedule is:
 
@@ -167,7 +167,7 @@ The initial mobilization payment forms part of the total programme funding; it i
 
 The proposed budget should transparently identify the founder's Research and Engineering Leadership allocation as well as the resources required for the agreed programme activities. The detailed allocation, responsibilities, milestones, and payment conditions will be defined in the sponsorship agreement.
 
-The proposed budget distinguishes between:
+If this research line is selected, its project-specific budget may distinguish between:
 
 **Phase 1 — Completion and Finalization Work**
 
@@ -190,7 +190,7 @@ Phase 2 expenses will be incurred only if the relevant prerequisites are satisfi
 
 If Phase 2 cannot proceed, any resulting change to the scope, deliverables, or allocation of funds will require an explicit written agreement between the parties.
 
-The USD 40,000 amount is a proposed founding sponsorship figure, not a purchase price for BAES, a valuation of its intellectual property, an equity investment, or an automatic grant of ownership or exclusive rights. Any commercial-use rights or licensing permissions are negotiable only through a separate written agreement.
+The USD 40,000 amount is the proposed founding sponsorship envelope for the announced BAES research portfolio, not a guaranteed project-specific allocation, a purchase price for BAES, a valuation of its intellectual property, an equity investment, or an automatic grant of ownership or exclusive rights. Any commercial-use rights or licensing permissions are negotiable only through a separate written agreement.
 
 The final agreement will define the scope, resources, access requirements, deliverables, and payment obligations.
 
@@ -308,7 +308,7 @@ Relevant public resources:
 
 - [BAES-Public — Public standard and research foundation](https://github.com/babak-rasti-meymandi/BAES-Public)
 - [BAES Foundation Status & Maturity — Established Foundation and validation boundaries](https://github.com/babak-rasti-meymandi/BAES-Public/blob/main/06_BAES_Foundation_Status_and_Maturity.md)
-- [Human-AI-Authorization-Evaluation — Related independent evaluation project](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation)
+- [Human-AI-Authorization-Evaluation — Independent evaluation project](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation)\n- [BAES-Research-Program — Coordinated research programme and project registry](https://github.com/babak-rasti-meymandi/BAES-Research-Program)
 - [Evaluation Brief — Research design and proposed budget](evaluation-brief.md)
 - [Research Phases and Current Scope](https://github.com/babak-rasti-meymandi/Human-AI-Authorization-Evaluation/blob/main/15-Research-Phases-and-Current-Scope.md)
 
